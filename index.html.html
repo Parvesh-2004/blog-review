@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog review card</title>
+    <style>
+         body {
+      font-family: Arial, sans-serif;
+      background: #f6c945; /* Yellow background */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.7);
+      max-width: 350px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #ffd900;
+      color: black;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .date {
+      color: gray;
+      font-size: 14px;
+      margin: 5px 0;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 10px 0;
+      color: black;
+    }
+
+    .description {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.4;
+      margin-bottom: 15px;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    .author img {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .author span {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    </style>
+
+
+
+</head>
+
+<body>
+    <div class="card">
+        <!-- Top Image -->
+        <img src="blog-card.png" alt="Card Image">
+    
+        <!-- Card Body -->
+        <div class="card-body">
+          <span class="tag">Learning</span>
+          <p class="date">Published 21 Dec 2023</p>
+          <h2 class="title">HTML & CSS foundations</h2>
+          <p class="description">
+            These languages are the backbone of every website, defining structure, content, and presentation.
+          </p>
+    
+          <!-- Author Section -->
+          <div class="author">
+            <img src="image-avatar.webp" alt="Author Image">
+            <span>Greg Hooper</span>
+          </div>
+        </div>
+      </div>
+    
+    
+</body>
+</html>
